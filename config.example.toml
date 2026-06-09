@@ -1,0 +1,4 @@
+# postwatch config. Copy to config.toml and edit.
+[sources.hiring_cafe]
+enabled = true
+queries = ["MLOps engineer", "data engineer"]

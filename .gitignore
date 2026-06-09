@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Runtime state and local config
+data/
+.env
+config.toml
+
+# Non-public facing markdown files
+AGENTS.md
+CLAUDE.md
+docs/decisions.md
+docs/design.md
